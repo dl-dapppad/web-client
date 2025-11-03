@@ -9,15 +9,6 @@ const breakpoints = useBreakpoints()
   <div class="app-footer">
     <app-logo class="app-footer__logo" />
     <app-button
-      class="app-footer__terms-link"
-      :text="$t('app-footer.terms-link')"
-      :size="breakpoints.isXSmall.value ? 'small' : 'medium'"
-      :route="{ name: $routes.termsOfUse }"
-      target="blank"
-      color="default"
-      scheme="default"
-    />
-    <app-button
       class="app-footer__github-link"
       :icon-left="$icons.github"
       :text="$t('app-footer.github-link')"
